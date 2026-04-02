@@ -1,0 +1,92 @@
+<!-- Задание 1: Первый и последний элементы -->
+<ul>
+	<li>Элемент 1</li>
+	<li>Элемент 2</li>
+	<li>Элемент 3</li>
+	<li>Элемент 4</li>
+</ul>
+<style>
+li:first-child {
+	color: red;
+}
+li:last-child {
+	color: green;
+}
+</style>
+
+<!-- Задание 2: nth-child -->
+<ul>
+	<li>Элемент 1</li>
+	<li>Элемент 2</li>
+	<li>Элемент 3</li>
+	<li>Элемент 4</li>
+	<li>Элемент 5</li>
+	<li>Элемент 6</li>
+</ul>
+<style>
+li:nth-child(3) {
+	font-weight: bold;
+}
+li:nth-child(even) {
+	background-color: #eee;
+}
+li:nth-child(odd) {
+	background-color: #ddd;
+}
+li:nth-child(3n) {
+	color: blue;
+}
+li:nth-last-child(2) {
+	text-decoration: underline;
+}
+</style>
+
+<!-- Задание 3: only-child -->
+<div>
+	<p>Я единственный потомок</p>
+</div>
+<div>
+	<p>Первый</p>
+	<p>Второй</p>
+</div>
+<style>
+div p:only-child {
+	color: purple;
+	font-style: italic;
+}
+</style>
+
+<!-- Задание 4: empty -->
+<div>
+	<p></p>
+	<p>Текст</p>
+</div>
+<style>
+p:empty {
+	background-color: yellow;
+}
+</style>
+
+<!-- Задание 5: first-of-type, last-of-type, nth-of-type -->
+<div>
+	<h2>Заголовок 1</h2>
+	<h2>Заголовок 2</h2>
+	<h2>Заголовок 3</h2>
+</div>
+<style>
+h2:first-of-type {
+	color: red;
+}
+h2:last-of-type {
+	color: green;
+}
+h2:nth-of-type(2) {
+	color: blue;
+}
+h2:nth-last-of-type(2) {
+	text-decoration: underline;
+}
+h2:only-of-type {
+	font-weight: bold;
+}
+</style>
